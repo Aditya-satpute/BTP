@@ -1,0 +1,168 @@
+{
+  "input": "D:\\BTP_Project\\Final_BTP_Report.docx",
+  "fonts_by_char_count": {},
+  "direct_run_formatting_runs": 36,
+  "direct_paragraph_formatting_paragraphs": 38,
+  "heading_like_paragraphs_not_heading_style": [
+    {
+      "para_index": 28,
+      "text": "Up to November: Literature review and bubble-detection framework",
+      "style": "Report Body"
+    },
+    {
+      "para_index": 31,
+      "text": "December: Bubble tracking and motion detection",
+      "style": "Report Body"
+    },
+    {
+      "para_index": 34,
+      "text": "January: Velocity and oscillation-amplitude measurement",
+      "style": "Report Body"
+    },
+    {
+      "para_index": 37,
+      "text": "February: Slug-plug motion characterization",
+      "style": "Report Body"
+    },
+    {
+      "para_index": 40,
+      "text": "March: Validation and final integration",
+      "style": "Report Body"
+    },
+    {
+      "para_index": 53,
+      "text": "Tool: OpenCV",
+      "style": "Report Body"
+    },
+    {
+      "para_index": 59,
+      "text": "Tool: OpenCV and calibrated tube geometry",
+      "style": "Report Body"
+    },
+    {
+      "para_index": 62,
+      "text": "Tools: SciPy peak detection and Gaussian filtering",
+      "style": "Report Body"
+    },
+    {
+      "para_index": 65,
+      "text": "Tools: OpenCV and NumPy",
+      "style": "Report Body"
+    },
+    {
+      "para_index": 68,
+      "text": "Tool: NumPy",
+      "style": "Report Body"
+    },
+    {
+      "para_index": 71,
+      "text": "Tools: NumPy and SciPy",
+      "style": "Report Body"
+    },
+    {
+      "para_index": 74,
+      "text": "Tool: Python/NumPy optimization logic",
+      "style": "Report Body"
+    },
+    {
+      "para_index": 77,
+      "text": "Tools: SciPy binary morphology and connected components",
+      "style": "Report Body"
+    },
+    {
+      "para_index": 80,
+      "text": "Tool: Python and NumPy",
+      "style": "Report Body"
+    },
+    {
+      "para_index": 83,
+      "text": "Tools: NumPy and mathematical geometry",
+      "style": "Report Body"
+    },
+    {
+      "para_index": 125,
+      "text": "Video",
+      "style": "Normal"
+    },
+    {
+      "para_index": 126,
+      "text": "Resolution",
+      "style": "Normal"
+    },
+    {
+      "para_index": 127,
+      "text": "Frame rate",
+      "style": "Normal"
+    },
+    {
+      "para_index": 128,
+      "text": "Frames",
+      "style": "Normal"
+    },
+    {
+      "para_index": 129,
+      "text": "Duration",
+      "style": "Normal"
+    }
+  ],
+  "examples": {
+    "direct_paragraph_formatting": [
+      {
+        "para_index": 5,
+        "text": "During operation, the working fluid is distributed as liquid slugs and vapour plugs. Heating in the evaporator produces ",
+        "style": "Report Body"
+      },
+      {
+        "para_index": 6,
+        "text": "PHP behaviour is influenced by filling ratio, heat input, inclination angle, working fluid, initial pressure and channel",
+        "style": "Report Body"
+      },
+      {
+        "para_index": 7,
+        "text": "Conventional visualization videos are commonly examined manually to identify vapour-plug formation, growth, movement, co",
+        "style": "Report Body"
+      },
+      {
+        "para_index": 8,
+        "text": "The two short videos initially available are sufficient for demonstrating the processing pipeline but not for training a",
+        "style": "Report Body"
+      },
+      {
+        "para_index": 11,
+        "text": "The experiments in [1] included filling ratios of 30%, 50% and 70%, inclination angles of 30 degrees, 45 degrees and 90 ",
+        "style": "Report Body"
+      }
+    ],
+    "direct_run_formatting": [
+      {
+        "para_index": 28,
+        "run_text": "Up to November: ",
+        "style": "Report Body"
+      },
+      {
+        "para_index": 30,
+        "run_text": "Expected output: ",
+        "style": "Report Body"
+      },
+      {
+        "para_index": 31,
+        "run_text": "December: ",
+        "style": "Report Body"
+      },
+      {
+        "para_index": 33,
+        "run_text": "Expected output: ",
+        "style": "Report Body"
+      },
+      {
+        "para_index": 34,
+        "run_text": "January: ",
+        "style": "Report Body"
+      }
+    ]
+  },
+  "notes": [
+    "Direct formatting is not always wrong, but it often causes inconsistent output when templates change.",
+    "Heading-like paragraphs not using Heading styles can break TOC and accessibility."
+  ]
+}

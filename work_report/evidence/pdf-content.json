@@ -1,0 +1,367 @@
+[
+  {
+    "page": 1,
+    "text": "Chapter 1\nIntroduction\n1.1 Introduction\nA pulsating heat pipe (PHP) is a passive two-phase heat-transfer device in which heat is\ntransported through repeated evaporation, condensation and motion of a working fluid inside a\ncapillary tube.\nDuring operation, the working fluid is distributed as liquid slugs and vapour plugs.\nHeating in the evaporator produces vapour generation and pressure fluctuations, while cooling in\nthe condenser causes condensation and vapour-plug collapse. These coupled processes produce\noscillatory or circulating movement of the two phases.\nPHP behaviour is influenced by filling ratio, heat input, inclination angle, working fluid,\ninitial pressure and channel geometry. Small changes in these parameters can alter start-up time,\nplug velocity, flow direction, phase distribution and thermal resistance. Flow visualization is\nconsequently required because temperature measurements alone cannot completely describe the\ninternal dynamics.\nConventional visualization videos are commonly examined manually to identify vapour-\nplug formation, growth, movement, coalescence and breakup. Manual analysis is time-\nconsuming, observer-dependent and difficult to repeat over thousands of frames. An automated\ncomputer-vision and machine-learning framework is therefore being developed to convert\nexperimental videos into quantitative time-series measurements.\nThe two short videos initially available are sufficient for demonstrating the processing\npipeline but not for training a publication-ready deep-learning model. A tube-constrained\nclassical computer-vision baseline has therefore been implemented first. Expert-corrected masks\nand a trained instance-segmentation model will be introduced after the larger experimental\ndataset becomes available.\n1.2 Literature Review",
+    "tables": [
+      [
+        [
+          "Chapter 1"
+        ],
+        [
+          "Introduction"
+        ],
+        [
+          "1.1 Introduction"
+        ],
+        [
+          "A pulsating heat pipe (PHP) is a passive two-phase heat-transfer device in which heat is"
+        ],
+        [
+          "transported through repeated evaporation, condensation and motion of a working fluid inside a"
+        ],
+        [
+          "capillary tube."
+        ],
+        [
+          "During operation, the working fluid is distributed as liquid slugs and vapour plugs."
+        ],
+        [
+          "Heating in the evaporator produces vapour generation and pressure fluctuations, while cooling in"
+        ],
+        [
+          "the condenser causes condensation and vapour-plug collapse. These coupled processes produce"
+        ],
+        [
+          "oscillatory or circulating movement of the two phases."
+        ],
+        [
+          "PHP behaviour is influenced by filling ratio, heat input, inclination angle, working fluid,"
+        ],
+        [
+          "initial pressure and channel geometry. Small changes in these parameters can alter start-up time,"
+        ],
+        [
+          "plug velocity, flow direction, phase distribution and thermal resistance. Flow visualization is"
+        ],
+        [
+          "consequently required because temperature measurements alone cannot completely describe the"
+        ],
+        [
+          "internal dynamics."
+        ],
+        [
+          "Conventional visualization videos are commonly examined manually to identify vapour-"
+        ],
+        [
+          "plug formation, growth, movement, coalescence and breakup. Manual analysis is time-"
+        ],
+        [
+          "consuming, observer-dependent and difficult to repeat over thousands of frames. An automated"
+        ],
+        [
+          "computer-vision and machine-learning framework is therefore being developed to convert"
+        ],
+        [
+          "experimental videos into quantitative time-series measurements."
+        ],
+        [
+          "The two short videos initially available are sufficient for demonstrating the processing"
+        ],
+        [
+          "pipeline but not for training a publication-ready deep-learning model. A tube-constrained"
+        ],
+        [
+          "classical computer-vision baseline has therefore been implemented first. Expert-corrected masks"
+        ],
+        [
+          "and a trained instance-segmentation model will be introduced after the larger experimental"
+        ],
+        [
+          "dataset becomes available."
+        ]
+      ]
+    ]
+  },
+  {
+    "page": 2,
+    "text": "Anand Kumar's project report [1] has been adopted as the main reference for the present work.\nFlow visualization and thermal-performance evaluation were performed using a single-loop\nborosilicate-glass pulsating heat pipe with a hybrid spiral-straight wire insert. The spiral portion\nwas placed in the evaporator to increase working-fluid interaction with the heated surface, while\nthe straight portion was intended to provide stability and reduce undesirable wire-wall contact.\nThe experiments in [1] included filling ratios of 30%, 50% and 70%, inclination angles of\n30 degrees, 45 degrees and 90 degrees, and heat inputs from approximately 10 W to 100 W.\nFormation and oscillatory movement of liquid slugs and vapour plugs were observed. A 30%\nfilling ratio provided insufficient liquid and increased the possibility of unstable oscillations and\ndry-out. At 70%, additional liquid delayed start-up. A 50% filling ratio produced a more\nbalanced phase distribution and comparatively stable circulation. Vertical operation generally\nproduced earlier start-up and lower thermal resistance because gravity and buoyancy assisted the\nmotion.\nShukla et al. [2] investigated an asymmetric dual-loop PHP made from borosilicate glass.\nAn alternating internal-diameter arrangement of 2.5 mm and 1.8 mm was compared with a\nuniform-diameter configuration. Start-up was observed to occur through bubble nucleation\nfollowed by rapid expansion or through expansion of an existing vapour plug. Initial fluid\ndistribution influenced the start-up mechanism and pressure behaviour. Geometrical asymmetry\npromoted start-up at lower wall superheat and supported directional circulation at comparatively\nlow heat loads.\nShukla and Kumar [3] examined initial pressure and non-condensable gases in a single-\nloop glass PHP using water at a 50% filling ratio. Initial pressures of 3.172, 3.741, 6.263 and\n20.112 kPa were investigated. Non-condensable gases produced a subcooling effect and hindered\ninternal fluid motion, although the adverse influence reduced as heat input increased. The lowest\ninitial pressure produced the best equivalent thermal resistance, whereas higher initial pressures\nincreased maximum heat-load capacity by approximately 16%.\nWire-induced asymmetry was studied by Shukla and Kumar [4]. A uniform 2.5 mm PHP,\na dual-diameter PHP and configurations with 0.7, 1.2 and 1.7 mm copper wires were compared.\nThe 1.2 mm wire produced a thermal resistance of 1.27 K/W at a 60% filling ratio, while the 1.7\nmm wire configuration produced an early start-up time of approximately 35 s. The insert altered",
+    "tables": [
+      [
+        [
+          "Anand Kumar's project report [1] has been adopted as the main reference for the present work."
+        ],
+        [
+          "Flow visualization and thermal-performance evaluation were performed using a single-loop"
+        ],
+        [
+          "borosilicate-glass pulsating heat pipe with a hybrid spiral-straight wire insert. The spiral portion"
+        ],
+        [
+          "was placed in the evaporator to increase working-fluid interaction with the heated surface, while"
+        ],
+        [
+          "the straight portion was intended to provide stability and reduce undesirable wire-wall contact."
+        ],
+        [
+          "The experiments in [1] included filling ratios of 30%, 50% and 70%, inclination angles of"
+        ],
+        [
+          "30 degrees, 45 degrees and 90 degrees, and heat inputs from approximately 10 W to 100 W."
+        ],
+        [
+          "Formation and oscillatory movement of liquid slugs and vapour plugs were observed. A 30%"
+        ],
+        [
+          "filling ratio provided insufficient liquid and increased the possibility of unstable oscillations and"
+        ],
+        [
+          "dry-out. At 70%, additional liquid delayed start-up. A 50% filling ratio produced a more"
+        ],
+        [
+          "balanced phase distribution and comparatively stable circulation. Vertical operation generally"
+        ],
+        [
+          "produced earlier start-up and lower thermal resistance because gravity and buoyancy assisted the"
+        ],
+        [
+          "motion."
+        ],
+        [
+          "Shukla et al. [2] investigated an asymmetric dual-loop PHP made from borosilicate glass."
+        ],
+        [
+          "An alternating internal-diameter arrangement of 2.5 mm and 1.8 mm was compared with a"
+        ],
+        [
+          "uniform-diameter configuration. Start-up was observed to occur through bubble nucleation"
+        ],
+        [
+          "followed by rapid expansion or through expansion of an existing vapour plug. Initial fluid"
+        ],
+        [
+          "distribution influenced the start-up mechanism and pressure behaviour. Geometrical asymmetry"
+        ],
+        [
+          "promoted start-up at lower wall superheat and supported directional circulation at comparatively"
+        ],
+        [
+          "low heat loads."
+        ],
+        [
+          "Shukla and Kumar [3] examined initial pressure and non-condensable gases in a single-"
+        ],
+        [
+          "loop glass PHP using water at a 50% filling ratio. Initial pressures of 3.172, 3.741, 6.263 and"
+        ],
+        [
+          "20.112 kPa were investigated. Non-condensable gases produced a subcooling effect and hindered"
+        ],
+        [
+          "internal fluid motion, although the adverse influence reduced as heat input increased. The lowest"
+        ],
+        [
+          "initial pressure produced the best equivalent thermal resistance, whereas higher initial pressures"
+        ],
+        [
+          "increased maximum heat-load capacity by approximately 16%."
+        ],
+        [
+          "Wire-induced asymmetry was studied by Shukla and Kumar [4]. A uniform 2.5 mm PHP,"
+        ],
+        [
+          "a dual-diameter PHP and configurations with 0.7, 1.2 and 1.7 mm copper wires were compared."
+        ],
+        [
+          "The 1.2 mm wire produced a thermal resistance of 1.27 K/W at a 60% filling ratio, while the 1.7"
+        ],
+        [
+          "mm wire configuration produced an early start-up time of approximately 35 s. The insert altered"
+        ]
+      ]
+    ]
+  },
+  {
+    "page": 3,
+    "text": "flow distribution, provided nucleation sites and delayed dry-out under selected conditions,\nalthough excessive blockage could increase flow resistance.\nThe supplied studies establish that PHP performance is directly related to the formation,\nsize, shape, distribution and movement of vapour plugs and liquid slugs. Visualization was used\nextensively, but a reusable automated procedure for extracting frame-wise plug characteristics\nwas not reported. The present project addresses this methodological requirement by converting\nvisualization videos into quantitative and reproducible measurements.\n1.3 Research Gap\nAlthough the reviewed studies successfully used flow visualization to explain PHP behaviour,\ntheir primary focus was the effect of geometry and operating conditions on thermal performance.\nA general automated framework for detecting, measuring and tracking individual vapour plugs\nthroughout complete videos was not presented. Manual or experiment-specific analysis can\nbecome time-consuming and may introduce observer-dependent variation when a large video\ndataset is considered.\n1.4 Objectives\n1.4.1 Main Objective\nThe main objective is to develop and validate an automated computer-vision and machine-\nlearning framework for investigating and quantitatively characterizing vapour-plug and liquid-\nslug dynamics in pulsating heat pipes using experimental flow-visualization videos.\n1.4.2 Specific Objectives\n1. To identify the visible tube and restrict image analysis to its interior.\n2. To detect compact, deformed and elongated vapour plugs while suppressing false\ndetections caused by the background, tube walls, clamps, wires and reflections.\n3. To calculate plug length, projected area, equivalent diameter, aspect ratio, circularity and\nphase occupancy.",
+    "tables": [
+      [
+        [
+          "flow distribution, provided nucleation sites and delayed dry-out under selected conditions,"
+        ],
+        [
+          "although excessive blockage could increase flow resistance."
+        ],
+        [
+          "The supplied studies establish that PHP performance is directly related to the formation,"
+        ],
+        [
+          "size, shape, distribution and movement of vapour plugs and liquid slugs. Visualization was used"
+        ],
+        [
+          "extensively, but a reusable automated procedure for extracting frame-wise plug characteristics"
+        ],
+        [
+          "was not reported. The present project addresses this methodological requirement by converting"
+        ],
+        [
+          "visualization videos into quantitative and reproducible measurements."
+        ],
+        [
+          "1.3 Research Gap"
+        ]
+      ],
+      [
+        [
+          "Although the reviewed studies successfully used flow visualization to explain PHP behaviour,"
+        ],
+        [
+          "their primary focus was the effect of geometry and operating conditions on thermal performance."
+        ],
+        [
+          "A general automated framework for detecting, measuring and tracking individual vapour plugs"
+        ],
+        [
+          "throughout complete videos was not presented. Manual or experiment-specific analysis can"
+        ],
+        [
+          "become time-consuming and may introduce observer-dependent variation when a large video"
+        ],
+        [
+          "dataset is considered."
+        ],
+        [
+          ""
+        ]
+      ],
+      [
+        [
+          "1.4 Objectives"
+        ],
+        [
+          "1.4.1 Main Objective"
+        ],
+        [
+          "The main objective is to develop and validate an automated computer-vision and machine-"
+        ],
+        [
+          "learning framework for investigating and quantitatively characterizing vapour-plug and liquid-"
+        ],
+        [
+          "slug dynamics in pulsating heat pipes using experimental flow-visualization videos."
+        ],
+        [
+          "1.4.2 Specific Objectives"
+        ]
+      ],
+      [
+        [
+          "1. To identify the visible tube and restrict image analysis to its interior."
+        ],
+        [
+          "2. To detect compact, deformed and elongated vapour plugs while suppressing false"
+        ],
+        [
+          "detections caused by the background, tube walls, clamps, wires and reflections."
+        ],
+        [
+          "3. To calculate plug length, projected area, equivalent diameter, aspect ratio, circularity and"
+        ],
+        [
+          "phase occupancy."
+        ]
+      ]
+    ]
+  },
+  {
+    "page": 4,
+    "text": "4. To track vapour plugs and calculate path velocity, signed vertical velocity and direction\nreversals.\n5. To generate interpretable graphs and representative annotated frames through a web\ndashboard.\n1.5 Proposed Timeline\nUp to November : Literature review and bubble-detection framework\nReview the selected research papers, define the project objectives, analyse the sample videos,\nlocalize the tube, exclude clamps and background objects, and develop a stable vapour-plug\ndetection system.\nExpected output : Completed literature review, defined methodology, working bubble-detection\nframework and preliminary visualization dashboard.\nDecember : Bubble tracking and motion detection\nStabilize detections across frames, assign persistent identities to bubbles, handle temporary\ndisappearance behind clamps, and identify upward, downward, oscillatory and stationary motion.\nExpected output : Reliable bubble trajectories and bubble-position-versus-time plots.\nJanuary : Velocity and oscillation-amplitude measurement\nCalculate instantaneous and average velocity, signed vertical velocity, direction reversals,\nmaximum displacement and oscillation amplitude. Introduce pixel-to-millimetre calibration\nwhere scale information is available.\nExpected output : Velocity-versus-time, displacement-versus-time and oscillation-amplitude\nplots.\nFebruary : Slug–plug motion characterization\nCalculate vapour-plug length, liquid-slug length, phase occupancy, plug spacing and shape\nvariation. Investigate oscillatory motion, directional circulation, coalescence, breakup and\nstagnation where reliable detection is possible.\nExpected output : Quantitative characterization of slug–plug motion and preliminary\nidentification of flow regimes.\nMarch : Validation and final integration\nCompare automated measurements with manually verified frames, calculate detection and\nmeasurement errors, improve the tracking pipeline, compare experimental videos, and finalize\nthe dashboard and documentation.",
+    "tables": [
+      [
+        [
+          null,
+          "4. To track vapour plugs and calculate path velocity, signed vertical velocity and direction"
+        ],
+        [
+          null,
+          "reversals."
+        ],
+        [
+          null,
+          "5. To generate interpretable graphs and representative annotated frames through a web"
+        ],
+        [
+          null,
+          "dashboard."
+        ],
+        [
+          "",
+          null
+        ]
+      ]
+    ]
+  },
+  {
+    "page": 5,
+    "text": "Expected output : Validated analysis framework, final graphs, comparative results, completed\nproject report and presentation.",
+    "tables": []
+  },
+  {
+    "page": 6,
+    "text": "Chapter 2\nProcedure Followed for Bubble Detection\n2.1 Introduction\nA complete video-analysis pipeline has been developed to convert raw flow-visualization videos\ninto quantitative measurements. The tube centreline is defined, clamps and hidden regions are\nexcluded, and intensity variation along the tube is recorded for every frame. A spatiotemporal\npersistence method is then used to retain coherent phase regions. Accepted vapour plugs are\nmeasured and tracked, and their characteristics are presented through a dashboard.\n2.2 Input Video Data\nThe supplied videos were recorded using a fixed camera and show a transparent single-loop tube.\nAll frames are processed during quantitative analysis. Five representative annotated frames are\nextracted only for presentation and must not be confused with the number of analysed frames.\nTable 2.1: Properties of the initial sample videos\nVideo Resolution Frame rate Frames Duration\nSample experiment 01 1280 x 720 pixels 30 frames/s 403 13.43 s\nSample experiment 02 1280 x 720 pixels 30 frames/s 417 13.90 s\n2.3 Tools and Technologies\n1. Reading the video\nTool: OpenCV\nThe first task is to read the videos and for that we use OpenCV, it reads frame rate, total frame\ncount, video resolution and individual video frames. Both supplied videos are processed\ncompletely\n● Video 1: 403 frames.\n● Video 2: 417 frames.\n● Frame rate: 30 frames/s.",
+    "tables": [
+      [
+        [
+          "Video",
+          "Resolution",
+          "Frame rate",
+          "Frames",
+          "Duration"
+        ],
+        [
+          "Sample experiment 01",
+          "1280 x 720 pixels",
+          "30 frames/s",
+          "403",
+          "13.43 s"
+        ],
+        [
+          "Sample experiment 02",
+          "1280 x 720 pixels",
+          "30 frames/s",
+          "417",
+          "13.90 s"
+        ]
+      ]
+    ]
+  },
+  {
+    "page": 7,
+    "text": "2. Tube localization\nTool: OpenCV and calibrated tube geometry\nA continuous path is defined through the left tube leg, U-bend and right tube leg. Only pixels\nlocated along this path are analysed. Everything outside the tube is ignored. This prevents\nbackground objects, wires and laboratory equipment from being detected as bubbles.\n3. Clamp exclusion\nTools: SciPy peak detection and Gaussian filtering\nA temporal-median intensity signal is calculated. Then bright stationary peaks produced by\nclamps are detected. Tube regions hidden behind the clamps are marked as ignored.\nNo bubble is estimated inside a completely hidden region.\n4. Frame preprocessing\nTools: OpenCV and NumPy\nEvery frame is converted to grayscale, processed using a median filter, and sampled along the\ntube centreline. This produces one intensity signal for every frame.\n5. Time–tube map construction\nTool: NumPy\nThe signals from all frames are combined into a two-dimensional matrix where the X-axis\nrepresents the position along the tube, the Y-axis represents elapsed video time, and colour\nindicates intensity change. A moving vapour plug appears as a connected structure across several\nframes.\n6. Robust intensity-change calculation\nTools: NumPy and SciPy\nA temporal baseline is calculated at every tube position, and the difference between the current\nintensity and baseline is measured. Median absolute deviation normalization is applied and\nGaussian filtering suppresses isolated noise. This produces a robust vapour-plug candidate score.\n7. Automatic sensitivity selection\nTool: Python/NumPy optimization logic\nSeveral detection thresholds between 0.65 and 1.15 are tested. The selected threshold attempts to\nremain consistent with approximately 5–10 visible vapour plugs, avoid unrealistically high\ndetection counts, minimize sudden count changes between frames, and preserve persistent",
+    "tables": []
+  },
+  {
+    "page": 8,
+    "text": "regions. The number of bubbles is not forcibly fixed at 5–10; that range is used only as a\nphysical sensitivity guide.\n8. Persistence filtering\nTools: SciPy binary morphology and connected components\nBinary closing and opening are applied in the combined time–tube domain. A candidate is\nretained only if it contains at least 35 time–position pixels, remains visible for at least five\nframes, and covers at least four tube positions. This removes one-frame reflections and short\ndetection flashes.\n9. Vapour-plug extraction\nTool: Python and NumPy\nContinuous detected regions along the tube are extracted as individual vapour plugs. The phase\ndefinitions include: vapour plug (any compact, deformed or elongated vapour region), Liquid\nslug (valid tube region not occupied by a vapour plug), and ignore (background, clamps and fully\nhidden tube sections). An elongated vapour plug is not classified as a liquid slug.\n10. Size and shape calculation\nTools: NumPy and mathematical geometry\nEach plug is approximated as a tube-confined capsule. The calculated quantities include plug\nlength, projected area, equivalent diameter, aspect ratio, circularity, confidence, and compact or\nelongated morphology. In terms of interpretation, an aspect ratio near 1 indicates a compact plug\nwhile a higher aspect ratio indicates an elongated plug; circularity near 1 indicates a round or\ncompact plug whereas lower circularity indicates an elongated or irregular plug. The present\ncompact/elongated classification is a geometric rule, not a trained classification model.\n2.4 Detailed Processing Procedure\n2.4.1 Video Selection and Metadata Extraction\nThe selected MP4 file is opened using OpenCV. Frame rate, frame count, image width and image\nheight are read before processing. Elapsed time is obtained by dividing the frame index by the\nframe rate. These values are also used to initialize the output files and select representative\nframes.",
+    "tables": []
+  },
+  {
+    "page": 9,
+    "text": "2.4.2 Definition of the Tube Region of Interest\nAnalysis of the complete image initially produced false detections because reflections, clamps,\nwires and background objects were interpreted as bubbles. A continuous centreline is therefore\ndefined through the left leg, U-bend and right leg. Only intensities sampled along this path are\nanalysed, incorporating the physical condition that vapour plugs can exist only inside the tube.\nFigure 2.1: Tube centreline and excluded clamp regions. The teal line represents the analysed tube path,\nwhile the red sections represent occluded regions excluded from measurement.\n2.4.3 Identification of Clamps and Occluded Regions\nThe clamps produce stationary high-intensity regions. A temporal-median signal is calculated\nand smoothed along each straight tube leg. Prominent peaks are detected, and approximately 22\ncentreline pixels on either side of every clamp are marked invalid. No phase boundary is\nestimated inside a fully hidden region.\n2.4.4 Frame Pre-processing\nEvery frame is converted to grayscale and filtered using a five-pixel median kernel. The filter\nsuppresses camera noise while preserving phase boundaries. Grayscale intensity is then sampled\nat every point on the calibrated tube centreline.",
+    "tables": []
+  },
+  {
+    "page": 10,
+    "text": "2.4.5 Construction of the Time-Tube Map\nThe sampled intensities are assembled into a two-dimensional matrix. Each row represents a\nvideo frame, and each column represents a position along the tube. Moving vapour plugs form\ncoherent or sloping structures, whereas brief reflections generally form isolated regions.\n2.4.6 Extraction of Individual Vapour Plugs\nContinuous active segments are extracted along the persistent mask in each frame. Every\nsegment is treated as one vapour-plug candidate. Compact and elongated regions are both vapour\nplugs. Liquid slug is defined as the valid tube region outside all vapour-plug masks, while the\nexterior and fully hidden sections are ignored.\n2.4.7 Calculation of Plug Size and Shape\nA detected region is approximated as a tube-confined capsule. Length is measured along the\ncurved centreline. Projected area, equivalent diameter, aspect ratio and circularity are calculated\nfrom the measured length and tube diameter. Aspect ratio close to 1 indicates a compact region,\nwhile a higher value indicates elongation. Circularity close to 1 indicates a compact region. In\nthe baseline, an aspect ratio of at least 2.4 is assigned the elongated morphology attribute.\n2.4.8 Tracking Between Frames\nThe centre of every plug is expressed as a cumulative distance along the tube. The Hungarian\nglobal-assignment algorithm associates current detections with existing tracks. An association is\naccepted within 75 pixels, and a track may remain unmatched for up to six frames so that brief\ngaps do not immediately create a new identity.\n2.4.9 Phase Occupancy\nVapour occupancy is calculated as the fraction of the valid visible tube path occupied by\naccepted vapour-plug regions. Liquid-slug occupancy is one minus the vapour occupancy. This\nquantity describes the visible path distribution and should not be interpreted as volumetric void\nfraction without additional optical and geometric calibration.\n2.4.10 Representative Annotation Frames",
+    "tables": []
+  },
+  {
+    "page": 11,
+    "text": "Accepted regions are mapped onto selected original frames. Compact vapour plugs are shown in\ngreen or teal, while elongated vapour plugs are shown in orange. Each annotation includes a\ntrack identity, morphology label and confidence value. The main dashboard continues to display\nthe unmodified source video; five annotated stills at approximately 10%, 30%, 50%, 70% and\n90% of the duration are shown below it.\n2.5 Output Files\n• analysis.json containing the summary, frame series and individual detections.\n• metrics.csv containing one row for every analysed video frame.\n• Five representative annotated JPEG images.\n• Processing figures showing tube localization, the time-tube signal and persistence\nfiltering.\n• An internal annotated MP4 file and a dashboard containing time-series graphs.\n2.6 Preparation of Training Data\nThe baseline can generate initial pseudo-labels, but these outputs must not be accepted directly\nas ground truth. Representative frames should be sampled across experiments, heat inputs, filling\nratios, inclinations, plug sizes and difficult reflections. SAM 2 or the present detector may\ngenerate initial masks, after which every instance must be corrected by a trained annotator.\nComplete videos must be allocated to training, validation or testing. Adjacent frames\nfrom one experiment must not be randomly divided between sets because this would cause\ntemporal leakage. A 70:15:15 split by complete experiment is proposed. Approximately 200-300\ncorrected masks may support a pilot study, while 800-1,500 representative frames are used for\nthe first useful model and more than 3,000 diverse frames are preferred for a stronger dataset.\n2.7 Proposed Deep-Learning Stage\nYOLO11-seg will be fine-tuned using pretrained weights after the labelled dataset is available.\nInstance segmentation is required because precise boundaries are needed for physical\nmeasurements. SAM 2 will be used as an annotation accelerator rather than as the sole final\ndetector. Mask R-CNN or Mask2Former may be compared if boundary accuracy is insufficient,",
+    "tables": []
+  },
+  {
+    "page": 12,
+    "text": "and tracking may subsequently be improved using ByteTrack, BoT-SORT or a mask-aware\ntracker.\nReferences\n[1] A. Kumar, Research by Anand Kumar, unpublished project report.\n[2] A. K. Shukla, E. D. Patel and S. Kumar, Study of an asymmetric dual loop pulsating heat\npipe: Visualization and parametric analysis, Applied Thermal Engineering, 245 (2024)\n122842.\n[3] A. K. Shukla and S. Kumar, Influence of initial pressure on the flow dynamics and\nthermal behavior of a single loop pulsating heat pipe, International Journal of Thermal\nSciences, 211 (2025) 109720.\n[4] A. K. Shukla and S. Kumar, A novel method for introducing asymmetry in pulsating heat\npipes to enhance performance, International Journal of Heat and Mass Transfer, 238\n(2025) 126436.",
+    "tables": []
+  }
+]

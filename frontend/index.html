@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="BubbleScope — video analytics for two-phase flow experiments." />
+    <title>BubbleScope · Two-phase flow analytics</title>
+    <link rel="stylesheet" href="/styles.css?v=3" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="BubbleScope home">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>BubbleScope</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#workspace">Workspace</a>
+        <a href="#results">Results</a>
+        <a href="#method">Method</a>
+      </nav>
+      <span class="engine-status"><span></span> CV engine ready</span>
+    </header>
+
+    <main id="top">
+      <section class="intro" aria-labelledby="page-title">
+        <div>
+          <p class="eyebrow">Two-phase flow · Computer vision</p>
+          <h1 id="page-title">Bubble behaviour, made measurable.</h1>
+          <p class="lede">A reproducible research workspace for detecting vapor plugs, deriving liquid-slug occupancy, and turning high-speed video into analysis-ready data.</p>
+        </div>
+        <div class="intro-note">
+          <span>Prototype 01</span>
+          <p>Persistent tube-analysis baseline<br />Designed for expert validation</p>
+        </div>
+      </section>
+
+      <section class="workspace panel" id="workspace" aria-labelledby="workspace-title">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Analysis workspace</p>
+            <h2 id="workspace-title">Run an experiment</h2>
+          </div>
+          <div class="step-marker"><span>01</span> Select &nbsp;·&nbsp; <span>02</span> Calibrate &nbsp;·&nbsp; <span>03</span> Analyse</div>
+        </div>
+
+        <div class="workspace-grid">
+          <div class="viewer-shell">
+            <div class="viewer-toolbar">
+              <span id="viewer-label">Source footage</span>
+              <span class="viewer-meta" id="viewer-meta">1280 × 720 · 30 fps</span>
+            </div>
+            <div class="video-stage">
+              <video id="video-player" controls muted playsinline></video>
+              <div class="video-empty" id="video-empty">
+                <span class="empty-glyph"></span>
+                <p>Select a sample or upload footage</p>
+              </div>
+              <div class="processing-overlay" id="processing-overlay" hidden>
+                <div class="spinner"></div>
+                <p id="processing-message">Preparing analysis</p>
+                <div class="progress-track"><i id="progress-bar"></i></div>
+                <span id="progress-label">0%</span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="controls" aria-label="Analysis controls">
+            <div class="control-group">
+              <label for="video-select">Experiment video</label>
+              <div class="select-wrap">
+                <select id="video-select"><option value="">Loading samples…</option></select>
+              </div>
+            </div>
+
+            <label class="upload-zone" id="upload-zone" for="video-upload">
+              <input id="video-upload" type="file" accept="video/*" />
+              <span class="upload-icon" aria-hidden="true"></span>
+              <strong>Drop a video here</strong>
+              <small>or choose a file · MP4, MOV, AVI</small>
+            </label>
+
+            <div class="control-group">
+              <div class="label-row">
+                <label for="calibration">Physical calibration</label>
+                <button class="info-button" type="button" title="Millimetres represented by one pixel. Leave blank to report pixel-domain measurements.">i</button>
+              </div>
+              <div class="input-suffix">
+                <input id="calibration" type="number" min="0" step="0.0001" placeholder="Optional" />
+                <span>mm / px</span>
+              </div>
+              <p class="hint">Leave blank for honest pixel-domain results.</p>
+            </div>
+
+            <div class="model-card">
+              <div>
+                <span class="model-icon"></span>
+                <div><strong>Persistent tube CV</strong><small>Time–tube map · persistence mask · tracking</small></div>
+              </div>
+              <span class="badge">Active</span>
+            </div>
+
+            <button class="primary-button" id="analyze-button" type="button">Analyse selected video</button>
+            <p class="error-message" id="error-message" role="alert"></p>
+          </aside>
+        </div>
+
+        <section class="annotation-gallery" id="annotation-gallery" hidden aria-labelledby="annotation-gallery-title">
+          <div class="gallery-heading">
+            <div>
+              <p class="eyebrow">Representative detections</p>
+              <h3 id="annotation-gallery-title">Annotated video frames</h3>
+            </div>
+            <p>Selected still frames illustrate the vapor-plug annotation approach. The player above remains the unmodified source video.</p>
+          </div>
+          <div class="annotation-grid" id="annotation-grid"></div>
+        </section>
+
+        <section class="processing-evidence" id="processing-evidence" hidden aria-labelledby="processing-evidence-title">
+          <div class="gallery-heading">
+            <div>
+              <p class="eyebrow">Inside the pipeline</p>
+              <h3 id="processing-evidence-title">Intermediate processing stages</h3>
+            </div>
+            <p>These images are generated from the selected experiment and provide visual evidence for each detection stage.</p>
+          </div>
+          <div class="stage-grid" id="stage-grid"></div>
+        </section>
+      </section>
+
+      <section class="results" id="results" aria-labelledby="results-title">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Computed output</p>
+            <h2 id="results-title">Behaviour summary</h2>
+          </div>
+          <div class="result-actions" id="result-actions" hidden>
+            <a id="csv-link" class="secondary-button" href="#">Export CSV</a>
+            <a id="json-link" class="secondary-button" href="#">Export JSON</a>
+          </div>
+        </div>
+
+        <div class="empty-results" id="empty-results">
+          <span></span>
+          <h3>No analysis yet</h3>
+          <p>Choose one of the supplied experiments and run the detector to populate the research dashboard.</p>
+        </div>
+
+        <div class="result-content" id="result-content" hidden>
+          <div class="metrics-grid">
+            <article class="metric"><span>Bubbles per frame</span><strong id="metric-count">—</strong><small id="count-range">median detected count</small></article>
+            <article class="metric"><span>Mean diameter</span><strong id="metric-diameter">—</strong><small id="diameter-unit">equivalent px</small></article>
+            <article class="metric"><span>Mean speed</span><strong id="metric-speed">—</strong><small id="speed-unit">pixels / second</small></article>
+            <article class="metric accent"><span>Flow regime</span><strong id="metric-regime">—</strong><small id="metric-slug">— elongated vapor plugs</small></article>
+          </div>
+
+          <div class="analysis-grid">
+            <article class="chart-card wide">
+              <div class="card-head"><div><h3>Motion and velocity</h3><p>0.5-second median-smoothed tracked motion</p></div><span class="legend"><i class="teal"></i>Speed magnitude <i class="amber"></i>Vertical velocity</span></div>
+              <canvas id="velocity-chart" height="260" aria-label="Velocity time series chart"></canvas>
+              <div class="axis-guide"><span><b>X axis</b> Elapsed video time (seconds)</span><span id="velocity-y-guide"><b>Y axis</b> Velocity (pixels/second)</span></div>
+              <p class="color-guide"><i class="teal"></i><b>Teal:</b> total path speed, always positive. <i class="amber"></i><b>Amber:</b> signed vertical velocity; above zero is upward, below zero is downward.</p>
+              <div class="behaviour-insight"><span>Motion interpretation</span><p id="motion-insight">Run an analysis to interpret direction changes and oscillation.</p></div>
+            </article>
+            <article class="chart-card">
+              <div class="card-head"><div><h3>Shape evolution</h3><p>Dimensionless shape descriptors over time</p></div><span class="legend"><i class="teal"></i>Aspect ratio <i class="amber"></i>Circularity</span></div>
+              <canvas id="shape-chart" height="260" aria-label="Shape time series chart"></canvas>
+              <div class="axis-guide"><span><b>X axis</b> Elapsed video time (seconds)</span><span><b>Y axis</b> Dimensionless shape value</span></div>
+              <p class="color-guide"><i class="teal"></i><b>Teal:</b> aspect ratio; 1 is compact, larger values are elongated. <i class="amber"></i><b>Amber:</b> circularity; 1 is round, smaller values are irregular or elongated.</p>
+              <div class="behaviour-insight"><span>Shape interpretation</span><p id="shape-insight">Run an analysis to interpret bubble elongation and flow regime.</p></div>
+            </article>
+            <article class="chart-card">
+              <div class="card-head"><div><h3>Tube phase occupancy</h3><p>Mean centreline fraction across the video</p></div></div>
+              <div class="donut-row">
+                <canvas id="composition-chart" width="190" height="190" aria-label="Vapor plug and liquid slug occupancy chart"></canvas>
+                <dl>
+                  <div><dt><i class="teal-dot"></i>Vapor plugs</dt><dd id="bubble-count">—</dd></div>
+                  <div><dt><i class="amber-dot"></i>Liquid slug</dt><dd id="slug-count">—</dd></div>
+                  <div><dt>Reversals</dt><dd id="reversal-count">—</dd></div>
+                </dl>
+              </div>
+            </article>
+          </div>
+
+          <div class="validation-note">
+            <span>Research note</span>
+            <p id="validation-text">Charts show a robust 0.5-second median trend; unsmoothed frame measurements remain available in CSV/JSON.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="method panel" id="method" aria-labelledby="method-title">
+        <div class="section-head">
+          <div><p class="eyebrow">Model roadmap</p><h2 id="method-title">From prototype to validated model</h2></div>
+          <p class="section-copy">The right progression for a limited-data research problem: establish a measurable baseline, create reliable labels, then train segmentation.</p>
+        </div>
+        <div class="pipeline">
+          <article><span>Current</span><h3>Persistent tube baseline</h3><p>Centreline calibration, clamp exclusion, time–tube segmentation, multi-frame morphology and persistence tracking.</p><small>Works now · no labels required</small></article>
+          <article><span>Next</span><h3>SAM 2 labelling</h3><p>Promptable masks accelerate expert annotation of representative frames and edge cases.</p><small>Annotation tool · not the final detector</small></article>
+          <article><span>Train</span><h3>YOLO11-seg</h3><p>Fine-tuned instance segmentation for compact and elongated vapor plugs; liquid slug is derived from the tube-mask complement.</p><small>Fast inference · deployable</small></article>
+          <article><span>Validate</span><h3>Physics-aware QA</h3><p>IoU, boundary F1, tracking accuracy, size error and velocity error against calibrated ground truth.</p><small>Publication-grade evidence</small></article>
+        </div>
+      </section>
+    </main>
+
+    <footer><span>BubbleScope Research Toolkit</span><p>Measurements stay local to this workstation.</p></footer>
+    <script src="/app.js?v=3" defer></script>
+  </body>
+</html>
+

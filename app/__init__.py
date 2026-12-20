@@ -1,0 +1,2 @@
+"""BubbleScope application package."""
+

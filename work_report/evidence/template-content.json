@@ -1,0 +1,1281 @@
+{
+  "paragraphs": [
+    {
+      "i": 0,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 1,
+      "style": "Normal",
+      "text": "Title in Title Case"
+    },
+    {
+      "i": 2,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 3,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 4,
+      "style": "Normal",
+      "text": "B.Tech Project Report submitted"
+    },
+    {
+      "i": 5,
+      "style": "Normal",
+      "text": "in partial fulfillment of the requirements "
+    },
+    {
+      "i": 6,
+      "style": "Normal",
+      "text": "for the degree of "
+    },
+    {
+      "i": 7,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 8,
+      "style": "Normal",
+      "text": "Bachelor of Technology"
+    },
+    {
+      "i": 9,
+      "style": "Normal",
+      "text": "in"
+    },
+    {
+      "i": 10,
+      "style": "Normal",
+      "text": "Mechanical Engineering"
+    },
+    {
+      "i": 11,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 12,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 13,
+      "style": "Normal",
+      "text": "by"
+    },
+    {
+      "i": 14,
+      "style": "Normal",
+      "text": "Name of the students"
+    },
+    {
+      "i": 15,
+      "style": "Normal",
+      "text": "----"
+    },
+    {
+      "i": 16,
+      "style": "Normal",
+      "text": "__"
+    },
+    {
+      "i": 17,
+      "style": "Normal",
+      "text": "under the guidance of"
+    },
+    {
+      "i": 18,
+      "style": "Normal",
+      "text": "Name of the supervisor"
+    },
+    {
+      "i": 19,
+      "style": "Normal",
+      "text": "----"
+    },
+    {
+      "i": 20,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 21,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 22,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 23,
+      "style": "Normal",
+      "text": "DEPARTMENT OF MECHANICAL ENGINEERING "
+    },
+    {
+      "i": 24,
+      "style": "Normal",
+      "text": "INDIAN INSTITUTE OF TECHNOLOGY PATNA "
+    },
+    {
+      "i": 25,
+      "style": "Normal",
+      "text": "Month, Year"
+    },
+    {
+      "i": 26,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 27,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 28,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 29,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 30,
+      "style": "Normal",
+      "text": "Certificate"
+    },
+    {
+      "i": 31,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 32,
+      "style": "Normal",
+      "text": "This is to certify that the work contained in this thesis titled “_____________” is a bonafide research work of Name of the Student, carried out in the Department of Mechanical Engineering, Indian Institute of Technology Patna, under my supervision and that it has not been submitted elsewhere for a degree.  "
+    },
+    {
+      "i": 33,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 34,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 35,
+      "style": "Normal",
+      "text": "Supervisor"
+    },
+    {
+      "i": 36,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 37,
+      "style": "Normal",
+      "text": "Date"
+    },
+    {
+      "i": 38,
+      "style": "Normal",
+      "text": "Place"
+    },
+    {
+      "i": 39,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 40,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 41,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 42,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 43,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 44,
+      "style": "Normal",
+      "text": "Declaration "
+    },
+    {
+      "i": 45,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 46,
+      "style": "Normal",
+      "text": "Name of the Student(s):"
+    },
+    {
+      "i": 47,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 48,
+      "style": "Normal",
+      "text": "Signature of the Student(s):"
+    },
+    {
+      "i": 49,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 50,
+      "style": "Normal",
+      "text": "B.Tech. Project Title:"
+    },
+    {
+      "i": 51,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 52,
+      "style": "Normal",
+      "text": "This is to certify that Mr/Ms _________________________________________"
+    },
+    {
+      "i": 53,
+      "style": "List Paragraph",
+      "text": "has/have sincerely worked on their project, "
+    },
+    {
+      "i": 54,
+      "style": "List Paragraph",
+      "text": "has/have contacted me regularly to update on the progress of the assigned project,"
+    },
+    {
+      "i": 55,
+      "style": "List Paragraph",
+      "text": "has/have received my comments on the preliminary version of the report and presentation and will address those prior to final submission/presentation, "
+    },
+    {
+      "i": 56,
+      "style": "List Paragraph",
+      "text": "may be allowed to present/defend the project before the department. "
+    },
+    {
+      "i": 57,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 58,
+      "style": "Normal",
+      "text": "Remarks (if any):"
+    },
+    {
+      "i": 59,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 60,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 61,
+      "style": "Normal",
+      "text": "Name of the Project Guide(s)\t                        Signature of the Project Guide(s)"
+    },
+    {
+      "i": 62,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 63,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 64,
+      "style": "Normal",
+      "text": "Date"
+    },
+    {
+      "i": 65,
+      "style": "index 1",
+      "text": ""
+    },
+    {
+      "i": 66,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 67,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 68,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 69,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 70,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 71,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 72,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 73,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 74,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 75,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 76,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 77,
+      "style": "Normal",
+      "text": "Dedicated to "
+    },
+    {
+      "i": 78,
+      "style": "Normal",
+      "text": "ABC"
+    },
+    {
+      "i": 79,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 80,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 81,
+      "style": "index 1",
+      "text": "Acknowledgements"
+    },
+    {
+      "i": 82,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 83,
+      "style": "Normal",
+      "text": "Express you acknowledgements to all those people whom you want to say Thank you very much. "
+    },
+    {
+      "i": 84,
+      "style": "Normal",
+      "text": "If some of the facilities of laboratories of MED or other departments or financial aid by external agencies or the equipment procured under such funding have been used for this work then they should be acknowledged. "
+    },
+    {
+      "i": 85,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 86,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 87,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 88,
+      "style": "Normal",
+      "text": "NAME OF THE STUDENTS"
+    },
+    {
+      "i": 89,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 90,
+      "style": "index 1",
+      "text": "Abstract"
+    },
+    {
+      "i": 91,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 92,
+      "style": "Normal",
+      "text": "Please write the abstract or summary of your report. This gives the very precise and brief idea about the novelty of your work as well as the significant conclusions and contributions made through this work. "
+    },
+    {
+      "i": 93,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 94,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 95,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 96,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 97,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 98,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 99,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 100,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 101,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 102,
+      "style": "Normal",
+      "text": "Key words: Key words arranged in hierarchal order of area, sub-area and so on, each to start with capital letter separated by semicolon and full stop after the last key word.  "
+    },
+    {
+      "i": 103,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 104,
+      "style": "Normal",
+      "text": "Contents"
+    },
+    {
+      "i": 105,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 106,
+      "style": "toc 2",
+      "text": "List of Figures \tvii"
+    },
+    {
+      "i": 107,
+      "style": "toc 2",
+      "text": "List of Tables \tviii"
+    },
+    {
+      "i": 108,
+      "style": "toc 2",
+      "text": "Nomenclature \tix"
+    },
+    {
+      "i": 109,
+      "style": "toc 1",
+      "text": "1 Introduction \t1"
+    },
+    {
+      "i": 110,
+      "style": "toc 2",
+      "text": "1.1\tIntorduction\t1"
+    },
+    {
+      "i": 111,
+      "style": "toc 3",
+      "text": "1.1.1\tThe Process \t2"
+    },
+    {
+      "i": 112,
+      "style": "toc 3",
+      "text": "1.1.2\tSalient Features \t3"
+    },
+    {
+      "i": 113,
+      "style": "toc 3",
+      "text": "1.1.3\tAdvantages \t4"
+    },
+    {
+      "i": 114,
+      "style": "toc 3",
+      "text": "1.1.4\tDisadvantages and Limitations\t5"
+    },
+    {
+      "i": 115,
+      "style": "toc 3",
+      "text": "1.1.5\tApplications \t6"
+    },
+    {
+      "i": 116,
+      "style": "toc 2",
+      "text": "1.2\tLiterature Review\t7"
+    },
+    {
+      "i": 117,
+      "style": "toc 2",
+      "text": "1.2\tMotivation\t8"
+    },
+    {
+      "i": 118,
+      "style": "toc 2",
+      "text": "1.2\tObjectives\t9"
+    },
+    {
+      "i": 119,
+      "style": "toc 1",
+      "text": "2 Methodology \t10"
+    },
+    {
+      "i": 120,
+      "style": "toc 2",
+      "text": "2.1\tIntroduction\t11"
+    },
+    {
+      "i": 121,
+      "style": "toc 2",
+      "text": "2.2\tMaterials and Methods\t12"
+    },
+    {
+      "i": 122,
+      "style": "toc 3",
+      "text": "2.2.1\tMaterials\t13"
+    },
+    {
+      "i": 123,
+      "style": "toc 3",
+      "text": "2.2.2\tDesign and Fabrication \t14"
+    },
+    {
+      "i": 124,
+      "style": "toc 1",
+      "text": "3 Results and Findings/ Developments \t15"
+    },
+    {
+      "i": 125,
+      "style": "toc 2",
+      "text": "3.1\tResults and Discussions \t16"
+    },
+    {
+      "i": 126,
+      "style": "toc 1",
+      "text": "4 Conclusions and Scope for Future Work \t17"
+    },
+    {
+      "i": 127,
+      "style": "toc 2",
+      "text": "4.1\tConclusions\t18"
+    },
+    {
+      "i": 128,
+      "style": "toc 2",
+      "text": "4.2\tScope for Future Work\t19"
+    },
+    {
+      "i": 129,
+      "style": "toc 1",
+      "text": "References\t20"
+    },
+    {
+      "i": 130,
+      "style": "toc 1",
+      "text": "Appendices\t21"
+    },
+    {
+      "i": 131,
+      "style": "toc 3",
+      "text": ""
+    },
+    {
+      "i": 132,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 133,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 134,
+      "style": "Normal",
+      "text": "List of Figures "
+    },
+    {
+      "i": 135,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 136,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 137,
+      "style": "Normal",
+      "text": "List of Tables  "
+    },
+    {
+      "i": 138,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 139,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 140,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 141,
+      "style": "Normal",
+      "text": "Nomenclature"
+    },
+    {
+      "i": 142,
+      "style": "Normal",
+      "text": " "
+    },
+    {
+      "i": 143,
+      "style": "Normal",
+      "text": "a\t= Semi-major axis of the ellipse, mm"
+    },
+    {
+      "i": 144,
+      "style": "Normal",
+      "text": "b\t= Semi-minor axis of the ellipse, mm"
+    },
+    {
+      "i": 145,
+      "style": "Normal",
+      "text": "r\t= Radius of the circle, mm "
+    },
+    {
+      "i": 146,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 147,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 148,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 149,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 150,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 151,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 152,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 153,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 154,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 155,
+      "style": "Normal",
+      "text": "Greek Symbols "
+    },
+    {
+      "i": 156,
+      "style": "Normal",
+      "text": "α \t= Component angle, °"
+    },
+    {
+      "i": 157,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 158,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 159,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 160,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 161,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 162,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 163,
+      "style": "Normal",
+      "text": "Acronyms  "
+    },
+    {
+      "i": 164,
+      "style": "Normal",
+      "text": "ANOVA\t≡ \tAnalysis of Variance "
+    },
+    {
+      "i": 165,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 166,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 167,
+      "style": "Normal",
+      "text": "Chapter 1"
+    },
+    {
+      "i": 168,
+      "style": "Normal",
+      "text": "Introduction "
+    },
+    {
+      "i": 169,
+      "style": "Normal",
+      "text": "\t"
+    },
+    {
+      "i": 170,
+      "style": "List Paragraph",
+      "text": "Introduction "
+    },
+    {
+      "i": 171,
+      "style": "Normal",
+      "text": "Every chapter should preferably start with an introduction about the chapter. Then sequentially plan and make the sections and subsections of each chapter. Main body of the report should be written in Times New Roman font with font size as 12. "
+    },
+    {
+      "i": 172,
+      "style": "Normal",
+      "text": "\tUse 1.5 line spacing (with zero point spacing before and after paragraph) for the main body of the report. Page layout should be set as A4 size with 1ʺ margin at top, bottom, left and right. Insert page numbers at the bottom center of the pages. Page numbering should be lower roman number for the front matters and use Arabic numbers from Chapter 1 onwards. "
+    },
+    {
+      "i": 173,
+      "style": "Normal",
+      "text": "\tInsert a line gap before and after each section, sub-section, figure or tables. If the figure and table captions/titles are too long, single line spacing may be used. Start each chapter from a new page. Use the Book Antiqua 22 font bold to write Chapter 1 (as shown at the top of this page), Book Antiqua 18 font bold for chapter name (in title case), Times New Roman 16 font bold for section and Times New Roman 14 font bold for sub-section. Do not provide sub-sub-section numbering. "
+    },
+    {
+      "i": 174,
+      "style": "Normal",
+      "text": " Use Indent of 0.5ʺ for first line in new paragraph except the first paragraph of any section or sub-section. "
+    },
+    {
+      "i": 175,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 176,
+      "style": "List Paragraph",
+      "text": " Section Name "
+    },
+    {
+      "i": 177,
+      "style": "Normal",
+      "text": "Report should be written in passive voice and do not use I or We in the main body of report. SI units should be followed all throughout the report. There should be a space gap between the value and its unit. Refer SI unit rules and style conventions for standard symbols, prefix, unit, suffix, subscript, superscript, abbreviations, mathematical symbols etc. "
+    },
+    {
+      "i": 178,
+      "style": "Normal",
+      "text": "Report should be preferably printed on one side of the good quality A4 size paper (bond paper need not be used) with hard binding. Number of report to be submitted is three. All report copies along with the necessary documents should be submitted to the Department of Mechanical Engineering office or the coordinating faculty member. "
+    },
+    {
+      "i": 179,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 180,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 181,
+      "style": "List Paragraph",
+      "text": " Name of Sub-section  "
+    },
+    {
+      "i": 182,
+      "style": "Normal",
+      "text": "Report should be written in passive voice and do not use I or We in the main body of report. SI units should be followed all throughout the report. There should be a space gap between the value and its unit. Refer SI unit rules and style conventions for standard symbols, prefix, unit, suffix, subscript, superscript, abbreviations, mathematical symbols etc. "
+    },
+    {
+      "i": 183,
+      "style": "Normal",
+      "text": "The txt is repeating to make you understand the formatting. Report should be preferably printed on one side of the good quality A4 size paper (bond paper need not be used) with hard binding. Number of report to be submitted is three. All report copies along with the necessary documents should be submitted to the Department of Mechanical Engineering office or the coordinating faculty member."
+    },
+    {
+      "i": 184,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 185,
+      "style": "Normal",
+      "text": "Chapter 2"
+    },
+    {
+      "i": 186,
+      "style": "Normal",
+      "text": "Style for Figure and Tables "
+    },
+    {
+      "i": 187,
+      "style": "Normal",
+      "text": "\t"
+    },
+    {
+      "i": 188,
+      "style": "List Paragraph",
+      "text": "  Figures "
+    },
+    {
+      "i": 189,
+      "style": "Chapter",
+      "text": "All figures and their captions must be center aligned. Each figure must have a caption below the figure that gives the detail of the figure and it should be contain the reference number also if the figure is not generated by you i.e. borrowed from any published article or website. Every single figure in the report must be referred in the text at the relevant location. For example the IIT Patna logo is shown in Fig. 2.1. "
+    },
+    {
+      "i": 190,
+      "style": "Chapter",
+      "text": ""
+    },
+    {
+      "i": 191,
+      "style": "Chapter",
+      "text": ""
+    },
+    {
+      "i": 192,
+      "style": "Chapter",
+      "text": "Figure 2.1: Official logo of Indian Institute of Technology Patna "
+    },
+    {
+      "i": 193,
+      "style": "Chapter",
+      "text": ""
+    },
+    {
+      "i": 194,
+      "style": "Normal",
+      "text": "To refer to a figure use this format: Fig. 2.1 (for the above figure) if the reference to this figure appears not at the beginning of a sentence. If the sentence starts with reference to figure use “Figure”. For example read the next sentence. Figure 2.1 shows the logo of Indian Institute of Technology Patna. All figures that appeared in Chapter 1 should be numbered sequentially as Figure 1.1, Figure 1.2 etc. Figures that are in Chapter 2 should be numbered as Figure 2.1, Figure 2.2 and so on. A figure should appear preferably just after (or just before) the paragraph where the discussion about this figure is provided. "
+    },
+    {
+      "i": 195,
+      "style": "List Paragraph",
+      "text": "  Tables "
+    },
+    {
+      "i": 196,
+      "style": "Chapter",
+      "text": "All tables and the table caption in the report must be center aligned. Foot notes to any table (if used) must also be center aligned. Every single table in the report must be referred in the text. Place the table just before or just after the paragraph where the discussion about that table is provided. Tables should be numbered as Table 1.1, Table 1.2 if they appear in chapter 1 and son on. For citing a table in the text, use the following style. Chemical composition of the workpiece materials are given in Table 2.1 or Table 2.1 provides the chemical composition of the workpiece materials used in the present work."
+    },
+    {
+      "i": 197,
+      "style": "Chapter",
+      "text": "\tTable content should be autofit to the content. For this select the Table and right click, then select the option ‘Autofit to Contents’. Contents inside the tables may be written using single spacing rather than using 1.5 line spacing. "
+    },
+    {
+      "i": 198,
+      "style": "Caption",
+      "text": ""
+    },
+    {
+      "i": 199,
+      "style": "Caption",
+      "text": "Table 2.1: Chemical composition of the workpiece materials "
+    },
+    {
+      "i": 200,
+      "style": "Chapter",
+      "text": ""
+    },
+    {
+      "i": 201,
+      "style": "Chapter",
+      "text": ""
+    },
+    {
+      "i": 202,
+      "style": "List Paragraph",
+      "text": "  Equations"
+    },
+    {
+      "i": 203,
+      "style": "Chapter",
+      "text": "All equations should also be numbered sequentially with equation numbers put inside parentheses ( ) placed towards the right most location of the page margin. All symbols used in equations should be detailed at relevant locations as well as at the nomenclature section. Provide equation numbers as (1.1), (1.2) etc. if they appear in chapter 1 and so on. Preferably use Insert  Equation menu to write the equations. "
+    },
+    {
+      "i": 204,
+      "style": "Chapter",
+      "text": "\tTo refer or cite the equations in the text, use following format: Eq. (1.1) or Eqs. (1.2) to (1.5) and so on. "
+    },
+    {
+      "i": 205,
+      "style": "Chapter",
+      "text": ""
+    },
+    {
+      "i": 206,
+      "style": "List Paragraph",
+      "text": "  Reference Style and Format"
+    },
+    {
+      "i": 207,
+      "style": "Normal",
+      "text": "Reference style and citation of references in the report may be using author surname, year format or number format. These two are briefly pointed out here."
+    },
+    {
+      "i": 208,
+      "style": "Normal",
+      "text": "\tFor surname, year format the citation of references in report should be as discussed in this paragraph and their reference style is provided in the Reference section. Remember that reference chapter should not be numbered by any chapter number (see next pages). If an article is authored by single author like Albert Einstein and article published in the year 1921, then in text it should be referred as: [Einstein, 1921]. If there are two authors in any article like Albert Einstein and Satyendra Nath Bose then it should be referred in text as: [Einstein and Bose, 1921]. If more than two authors are there in any article, it should be cited as: [Einstein et al., 1921]. For example: The general theory of relativity and the mass-energy equivalence formula is represented as  [Einstein, 1921]. More than one citation in the same square bracket should be separated by semicolon (;) like [Einstein, 1921; Einstein and Bose, 1921; Einstein et al., 1921]. "
+    },
+    {
+      "i": 209,
+      "style": "Normal",
+      "text": "If the author surname is the person being referred in the sentence then it could be written as: Einstein [1921] presented the general relativity and special relativity --------- or Einstein and Bose [1921] demonstrated the correlations between identical bosons --------- or Einstein et al. [1921] presented the law of ---------. "
+    },
+    {
+      "i": 210,
+      "style": "Normal",
+      "text": "\tIn all such above cases, the references at the Reference chapter should be alphabetically (followed by year) sorted. If one author has more than one paper in the same year then it could be numbered as a, b after the year. Like Einstein et al. [1921a], Einstein et al. [1921b] etc. "
+    },
+    {
+      "i": 211,
+      "style": "Normal",
+      "text": "\tAlternatively, if number format is used for the citation of references in the text, then the reference number should appear in the square bracket like - The effect of process parameters on the mechanical strength has been studied by many researchers [1, 2].  In this case, the references must be listed in the Reference section in the sequence they appear in the text. "
+    },
+    {
+      "i": 212,
+      "style": "Normal",
+      "text": "\tHowever, the reference style presented in next two pages may not be strictly followed and any journal of renowned publishing house may be referred for the reference style but they have to be uniform for all the references given in your report. "
+    },
+    {
+      "i": 213,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 214,
+      "style": "Normal",
+      "text": "References"
+    },
+    {
+      "i": 215,
+      "style": "Normal",
+      "text": "Chu, W.H.; Tung, P.C. (2005) Development of an automatic arc welding system using a sliding mode control. International Journal of Machine Tools & Manufacture, 45: 933–939. "
+    },
+    {
+      "i": 216,
+      "style": "Normal",
+      "text": "Erden, E.; Kaftanoglu, B. (1980) Heat transfer modeling of electric discharge machining. Proceedings of 21st MTDR Conference, Swansea, pp. 351–358. "
+    },
+    {
+      "i": 217,
+      "style": "Normal",
+      "text": "Shankar, P. (1996) Analysis of spark discharge in EDM process, M.Tech Thesis, Indian Institute of Technology, Kanpur (If soft copy, mention DOI or URL of the soft copy of thesis). "
+    },
+    {
+      "i": 218,
+      "style": "Normal",
+      "text": "Teker, T.; Kurşun, T. (2011) Weldability of AISI 430/AISI 1030 steel couples via the synergic controlled pulsed (GMAW-P) and manual gas metal arc (GMAW) welding techniques. Materials and Manufacturing Processes, 26(7): 926–932."
+    },
+    {
+      "i": 219,
+      "style": "Normal",
+      "text": "Zeid, I. (1998) CAD/CAM Theory and Practice. Tata McGraw Hill Publishing Company Limited, New Delhi."
+    },
+    {
+      "i": 220,
+      "style": "Normal",
+      "text": "Zhiyong, L.; Srivatsan, T.S.; Hongzhi, Z.; Xiaocheng, Y.; Yong, G. (2011) On the use of arc radiation to detect the quality of gas metal arc welds. Materials and Manufacturing Processes, 26(7): 933–941."
+    },
+    {
+      "i": 221,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 222,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 223,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 224,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 225,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 226,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 227,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 228,
+      "style": "Normal",
+      "text": "References"
+    },
+    {
+      "i": 229,
+      "style": "Chapter",
+      "text": "Y. Ruan, X.M. Qiu, W.B. Gong, D.Q. Sun, Y.P. Li, Mechanical properties and microstructures of 6082-T6 joint welded by twin wire metal inert gas arc welding with the SiO2 flux, Materials and Design 35 (2012) 20–24."
+    },
+    {
+      "i": 230,
+      "style": "Chapter",
+      "text": "S.G. Parshin, Using ultrafine particles of activating fluxes for increasing the productivity of MIG/MAG welding of steels, Welding International 26(10) (2012) 800–804."
+    },
+    {
+      "i": 231,
+      "style": "Chapter",
+      "text": "A. Erden, B. Kaftanoglu, Heat transfer modeling of electric discharge machining, 21st MTDR Conference, Swansea, 1980, pp. 351–358."
+    },
+    {
+      "i": 232,
+      "style": "Chapter",
+      "text": "J.N. Reddy, An Introduction to the Finite Element Method, 2nd ed., McGraw-Hill, New Delhi, 1993."
+    },
+    {
+      "i": 233,
+      "style": "Chapter",
+      "text": "A. Ghosh, A.K. Mallik, Manufacturing Science, Affiliated East–West Press, 1985."
+    },
+    {
+      "i": 234,
+      "style": "Chapter",
+      "text": "P. Shankar, Analysis of spark discharge in EDM process, M.Tech Thesis, Indian Institute of Technology, Kanpur, 1996 (If soft copy, mention DOI or URL of the soft copy of thesis). "
+    },
+    {
+      "i": 235,
+      "style": "Chapter",
+      "text": ""
+    },
+    {
+      "i": 236,
+      "style": "Chapter",
+      "text": ""
+    },
+    {
+      "i": 237,
+      "style": "Chapter",
+      "text": ""
+    },
+    {
+      "i": 238,
+      "style": "Normal",
+      "text": ""
+    },
+    {
+      "i": 239,
+      "style": "Normal",
+      "text": "Web References:"
+    },
+    {
+      "i": 240,
+      "style": "Chapter",
+      "text": "Title of webpage or web document, URL, (accessed on – dd/mm/yyyy). "
+    },
+    {
+      "i": 241,
+      "style": "Chapter",
+      "text": "Title of webpage or web document, URL, (accessed on – dd/mm/yyyy)."
+    },
+    {
+      "i": 242,
+      "style": "Chapter",
+      "text": ""
+    }
+  ],
+  "tables": [
+    [
+      [
+        "Title of the figure ",
+        "1"
+      ],
+      [
+        "Title of the figure ",
+        "3"
+      ]
+    ],
+    [
+      [
+        "Title of table to be placed at the top of the table",
+        "6"
+      ],
+      [
+        "Title of the table",
+        "8"
+      ],
+      [
+        "",
+        ""
+      ]
+    ],
+    [
+      [
+        "Parameter",
+        "Value (Unit)"
+      ],
+      [
+        "C",
+        "1.0"
+      ],
+      [
+        "S",
+        "0.1"
+      ]
+    ]
+  ],
+  "sections": [
+    {
+      "width": 7557135,
+      "height": 10693400,
+      "top": 914400,
+      "bottom": 914400,
+      "left": 914400,
+      "right": 914400,
+      "header": 457200,
+      "footer": 457200
+    },
+    {
+      "width": 7557135,
+      "height": 10693400,
+      "top": 914400,
+      "bottom": 914400,
+      "left": 914400,
+      "right": 914400,
+      "header": 457200,
+      "footer": 457200
+    }
+  ]
+}

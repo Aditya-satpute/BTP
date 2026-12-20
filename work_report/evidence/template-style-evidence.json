@@ -1,0 +1,173 @@
+{
+  "input": "D:\\BTP_Project\\work_report\\Report_template.docx",
+  "fonts_by_char_count": {
+    "Times New Roman": 8906,
+    "Book Antiqua": 299,
+    "CMU Serif Roman": 89,
+    "Lucida Handwriting": 16
+  },
+  "direct_run_formatting_runs": 454,
+  "direct_paragraph_formatting_paragraphs": 206,
+  "heading_like_paragraphs_not_heading_style": [
+    {
+      "para_index": 2,
+      "text": "Title in Title Case",
+      "style": "Normal"
+    },
+    {
+      "para_index": 9,
+      "text": "Bachelor of Technology",
+      "style": "Normal"
+    },
+    {
+      "para_index": 11,
+      "text": "Mechanical Engineering",
+      "style": "Normal"
+    },
+    {
+      "para_index": 15,
+      "text": "Name of the students",
+      "style": "Normal"
+    },
+    {
+      "para_index": 16,
+      "text": "----",
+      "style": "Normal"
+    },
+    {
+      "para_index": 17,
+      "text": "__",
+      "style": "Normal"
+    },
+    {
+      "para_index": 19,
+      "text": "Name of the supervisor",
+      "style": "Normal"
+    },
+    {
+      "para_index": 20,
+      "text": "----",
+      "style": "Normal"
+    },
+    {
+      "para_index": 24,
+      "text": "DEPARTMENT OF MECHANICAL ENGINEERING ",
+      "style": "Normal"
+    },
+    {
+      "para_index": 25,
+      "text": "INDIAN INSTITUTE OF TECHNOLOGY PATNA ",
+      "style": "Normal"
+    },
+    {
+      "para_index": 31,
+      "text": "Certificate",
+      "style": "Normal"
+    },
+    {
+      "para_index": 45,
+      "text": "Declaration ",
+      "style": "Normal"
+    },
+    {
+      "para_index": 78,
+      "text": "Dedicated to ",
+      "style": "Normal"
+    },
+    {
+      "para_index": 79,
+      "text": "ABC",
+      "style": "Normal"
+    },
+    {
+      "para_index": 105,
+      "text": "Contents",
+      "style": "Normal"
+    },
+    {
+      "para_index": 107,
+      "text": "List of Figures \tvii",
+      "style": "toc 2"
+    },
+    {
+      "para_index": 108,
+      "text": "List of Tables \tviii",
+      "style": "toc 2"
+    },
+    {
+      "para_index": 109,
+      "text": "Nomenclature \tix",
+      "style": "toc 2"
+    },
+    {
+      "para_index": 135,
+      "text": "List of Figures ",
+      "style": "Normal"
+    },
+    {
+      "para_index": 138,
+      "text": "List of Tables  ",
+      "style": "Normal"
+    }
+  ],
+  "examples": {
+    "direct_paragraph_formatting": [
+      {
+        "para_index": 1,
+        "text": "",
+        "style": "Normal"
+      },
+      {
+        "para_index": 2,
+        "text": "Title in Title Case",
+        "style": "Normal"
+      },
+      {
+        "para_index": 3,
+        "text": "",
+        "style": "Normal"
+      },
+      {
+        "para_index": 4,
+        "text": "",
+        "style": "Normal"
+      },
+      {
+        "para_index": 5,
+        "text": "B.Tech Project Report submitted",
+        "style": "Normal"
+      }
+    ],
+    "direct_run_formatting": [
+      {
+        "para_index": 2,
+        "run_text": "Title in Title Case",
+        "style": "Normal"
+      },
+      {
+        "para_index": 5,
+        "run_text": "B.Tech Project Report",
+        "style": "Normal"
+      },
+      {
+        "para_index": 5,
+        "run_text": " ",
+        "style": "Normal"
+      },
+      {
+        "para_index": 5,
+        "run_text": "s",
+        "style": "Normal"
+      },
+      {
+        "para_index": 5,
+        "run_text": "ubmitted",
+        "style": "Normal"
+      }
+    ]
+  },
+  "notes": [
+    "Direct formatting is not always wrong, but it often causes inconsistent output when templates change.",
+    "Heading-like paragraphs not using Heading styles can break TOC and accessibility."
+  ]
+}

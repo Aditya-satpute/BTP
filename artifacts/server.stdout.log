@@ -1,0 +1,53 @@
+INFO:     127.0.0.1:61734 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60982 - "GET / HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60982 - "GET /styles.css?v=3 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56932 - "GET /app.js?v=3 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56932 - "GET /api/videos HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56932 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56932 - "GET /api/videos/1-s2.0-S0735193325003240-mmc1.mp4 HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:56932 - "GET /api/videos/1-s2.0-S0735193325003240-mmc1.mp4 HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:56932 - "GET /api/videos/1-s2.0-S0735193325003240-mmc1.mp4 HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:56932 - "GET /api/videos/1-s2.0-S0735193325003240-mmc1.mp4 HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:54243 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54243 - "GET /styles.css?v=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55071 - "GET /app.js?v=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55071 - "GET /api/videos HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55071 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55071 - "GET /api/videos/1-s2.0-S0735193325003240-mmc1.mp4 HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:55071 - "POST /api/analyze HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:55071 - "GET /api/jobs/6175d54e47b6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55071 - "GET /api/jobs/6175d54e47b6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55071 - "GET /api/jobs/6175d54e47b6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55071 - "GET /api/jobs/6175d54e47b6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55071 - "GET /api/jobs/6175d54e47b6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55071 - "GET /api/jobs/6175d54e47b6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55071 - "GET /api/jobs/6175d54e47b6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55071 - "GET /api/jobs/6175d54e47b6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55071 - "GET /api/jobs/6175d54e47b6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55071 - "GET /api/jobs/6175d54e47b6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55071 - "GET /api/jobs/6175d54e47b6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55071 - "GET /api/jobs/6175d54e47b6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55071 - "GET /api/jobs/6175d54e47b6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55071 - "GET /api/jobs/6175d54e47b6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55071 - "GET /api/jobs/6175d54e47b6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55071 - "GET /api/jobs/6175d54e47b6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55071 - "GET /api/jobs/6175d54e47b6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55071 - "GET /api/jobs/6175d54e47b6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55071 - "GET /api/jobs/6175d54e47b6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55071 - "GET /api/jobs/6175d54e47b6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55071 - "GET /api/jobs/6175d54e47b6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55071 - "GET /api/jobs/6175d54e47b6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55071 - "GET /api/jobs/6175d54e47b6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55071 - "GET /api/jobs/6175d54e47b6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55071 - "GET /api/jobs/6175d54e47b6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55071 - "GET /api/jobs/6175d54e47b6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55071 - "GET /api/jobs/6175d54e47b6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55071 - "GET /api/results/6175d54e47b6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55071 - "GET /api/results/6175d54e47b6/annotation_frame_000040.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55810 - "GET /api/results/6175d54e47b6/annotation_frame_000121.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57112 - "GET /api/results/6175d54e47b6/annotation_frame_000201.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64042 - "GET /api/results/6175d54e47b6/annotation_frame_000281.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64967 - "GET /api/results/6175d54e47b6/annotation_frame_000362.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59727 - "GET /api/results/6175d54e47b6/stage_01_tube_roi.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57112 - "GET /api/results/6175d54e47b6/stage_02_time_tube_map.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55071 - "GET /api/results/6175d54e47b6/stage_03_persistence_mask.jpg HTTP/1.1" 200 OK

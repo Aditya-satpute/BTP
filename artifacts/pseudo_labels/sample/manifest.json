@@ -1,0 +1,77 @@
+{
+  "source_video": "D:\\BTP_Project\\Videos\\1-s2.0-S0735193325003240-mmc1.mp4",
+  "fps": 30.0,
+  "source_frames": 403,
+  "exported_frames": 5,
+  "sampling_interval_frames": 60,
+  "detector_threshold": 0.85,
+  "label_policy": "Vapor plugs are proposed by persistent tube-constrained CV. Liquid slug is the valid tube interior minus vapor-plug masks. Clamp/occlusion and outside-tube pixels are ignored.",
+  "warning": "Pseudo-labels must be reviewed; do not use them as the validation set.",
+  "frames": [
+    {
+      "image": "images/1-s2.0-S0735193325003240-mmc1_f000000.jpg",
+      "frame": 0,
+      "time_s": 0.0,
+      "vapor_plugs": 10,
+      "minimum_score_ratio": 0.9944,
+      "status": "reject_or_relabel",
+      "phase_encoding": {
+        "1": "liquid_slug",
+        "2": "vapor_plug",
+        "255": "ignore"
+      }
+    },
+    {
+      "image": "images/1-s2.0-S0735193325003240-mmc1_f000060.jpg",
+      "frame": 60,
+      "time_s": 2.0,
+      "vapor_plugs": 7,
+      "minimum_score_ratio": 0.8861,
+      "status": "reject_or_relabel",
+      "phase_encoding": {
+        "1": "liquid_slug",
+        "2": "vapor_plug",
+        "255": "ignore"
+      }
+    },
+    {
+      "image": "images/1-s2.0-S0735193325003240-mmc1_f000120.jpg",
+      "frame": 120,
+      "time_s": 4.0,
+      "vapor_plugs": 4,
+      "minimum_score_ratio": 1.2829,
+      "status": "review",
+      "phase_encoding": {
+        "1": "liquid_slug",
+        "2": "vapor_plug",
+        "255": "ignore"
+      }
+    },
+    {
+      "image": "images/1-s2.0-S0735193325003240-mmc1_f000180.jpg",
+      "frame": 180,
+      "time_s": 6.0,
+      "vapor_plugs": 3,
+      "minimum_score_ratio": 1.0932,
+      "status": "review",
+      "phase_encoding": {
+        "1": "liquid_slug",
+        "2": "vapor_plug",
+        "255": "ignore"
+      }
+    },
+    {
+      "image": "images/1-s2.0-S0735193325003240-mmc1_f000240.jpg",
+      "frame": 240,
+      "time_s": 8.0,
+      "vapor_plugs": 8,
+      "minimum_score_ratio": 0.9014,
+      "status": "reject_or_relabel",
+      "phase_encoding": {
+        "1": "liquid_slug",
+        "2": "vapor_plug",
+        "255": "ignore"
+      }
+    }
+  ]
+}
